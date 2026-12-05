@@ -1,0 +1,8 @@
+﻿Project: MarketPulse AI
+Dataset: UCI Bank Marketing
+Source: https://archive.ics.uci.edu/dataset/222/bank+marketing
+Primary file: bank-full.csv
+Format: CSV
+Delimiter: Semicolon
+Purpose: Marketing campaign response analysis
+Target variable: y

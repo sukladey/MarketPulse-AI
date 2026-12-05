@@ -1,0 +1,18 @@
+
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.py[cod]
+.ipynb_checkpoints/
+
+# Secrets
+.env
+
+# Model files
+models/*.pkl
+
+# Temporary files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,302 @@
+age_group,job,balance_segment,Customer_Count,Converted,Conversion_Rate
+65+,self-employed,Low Balance,3,3,100.0
+26-35,retired,Medium Balance,1,1,100.0
+56-65,unknown,Very High Balance,3,2,66.66666666666666
+65+,retired,High Balance,53,27,50.943396226415096
+65+,management,Medium Balance,14,7,50.0
+65+,self-employed,Medium Balance,4,2,50.0
+65+,technician,Low Balance,4,2,50.0
+18-25,entrepreneur,Medium Balance,2,1,50.0
+18-25,housemaid,Medium Balance,2,1,50.0
+46-55,student,Medium Balance,2,1,50.0
+65+,entrepreneur,Negative Balance,2,1,50.0
+65+,housemaid,High Balance,2,1,50.0
+65+,housemaid,Negative Balance,2,1,50.0
+65+,technician,High Balance,2,1,50.0
+65+,technician,Negative Balance,2,1,50.0
+65+,housemaid,Medium Balance,17,8,47.05882352941176
+65+,retired,Medium Balance,291,134,46.04810996563574
+56-65,self-employed,Very High Balance,11,5,45.45454545454545
+65+,management,Low Balance,11,5,45.45454545454545
+65+,retired,Low Balance,221,98,44.34389140271493
+36-45,unknown,Negative Balance,10,4,40.0
+18-25,student,Very High Balance,5,2,40.0
+65+,admin.,Medium Balance,5,2,40.0
+18-25,student,Low Balance,266,101,37.96992481203007
+18-25,self-employed,Low Balance,11,4,36.36363636363637
+36-45,student,Medium Balance,11,4,36.36363636363637
+18-25,student,Medium Balance,111,38,34.234234234234236
+18-25,management,Medium Balance,33,11,33.33333333333333
+65+,retired,Very High Balance,21,7,33.33333333333333
+18-25,self-employed,Medium Balance,12,4,33.33333333333333
+18-25,student,High Balance,9,3,33.33333333333333
+65+,retired,Negative Balance,49,16,32.6530612244898
+36-45,technician,Very High Balance,43,13,30.23255813953488
+56-65,admin.,Very High Balance,10,3,30.0
+56-65,technician,Very High Balance,10,3,30.0
+26-35,student,Medium Balance,131,38,29.00763358778626
+56-65,management,High Balance,59,17,28.8135593220339
+18-25,admin.,Medium Balance,28,8,28.57142857142857
+18-25,unemployed,Medium Balance,7,2,28.57142857142857
+26-35,student,High Balance,36,10,27.77777777777778
+26-35,unknown,Low Balance,18,5,27.77777777777778
+36-45,student,Low Balance,29,8,27.586206896551722
+26-35,student,Very High Balance,11,3,27.27272727272727
+46-55,admin.,Very High Balance,15,4,26.666666666666668
+26-35,self-employed,High Balance,23,6,26.08695652173913
+18-25,management,Low Balance,71,18,25.352112676056336
+18-25,management,Negative Balance,4,1,25.0
+36-45,student,Negative Balance,4,1,25.0
+65+,technician,Medium Balance,4,1,25.0
+65+,unknown,Medium Balance,4,1,25.0
+26-35,management,Very High Balance,83,20,24.096385542168676
+56-65,unemployed,Medium Balance,42,10,23.809523809523807
+26-35,self-employed,Medium Balance,135,32,23.703703703703706
+36-45,unemployed,High Balance,34,8,23.52941176470588
+46-55,housemaid,High Balance,17,4,23.52941176470588
+56-65,retired,Very High Balance,30,7,23.333333333333332
+56-65,admin.,Medium Balance,134,31,23.134328358208954
+56-65,retired,High Balance,74,17,22.972972972972975
+18-25,entrepreneur,Low Balance,9,2,22.22222222222222
+36-45,entrepreneur,Very High Balance,9,2,22.22222222222222
+26-35,technician,Very High Balance,50,11,22.0
+18-25,technician,Medium Balance,41,9,21.951219512195124
+56-65,retired,Medium Balance,393,86,21.882951653944023
+26-35,management,High Balance,188,41,21.808510638297875
+18-25,services,Medium Balance,23,5,21.73913043478261
+56-65,technician,High Balance,23,5,21.73913043478261
+46-55,unemployed,Low Balance,143,31,21.678321678321677
+26-35,unemployed,Medium Balance,99,21,21.21212121212121
+18-25,student,Negative Balance,19,4,21.052631578947366
+18-25,technician,Low Balance,91,19,20.87912087912088
+56-65,management,Medium Balance,257,53,20.622568093385212
+18-25,blue-collar,Medium Balance,40,8,20.0
+56-65,management,Very High Balance,35,7,20.0
+36-45,admin.,Very High Balance,25,5,20.0
+18-25,unemployed,Low Balance,15,3,20.0
+56-65,self-employed,High Balance,10,2,20.0
+18-25,housemaid,Low Balance,5,1,20.0
+18-25,technician,High Balance,5,1,20.0
+46-55,unknown,High Balance,5,1,20.0
+65+,unknown,Low Balance,5,1,20.0
+26-35,student,Low Balance,265,50,18.867924528301888
+26-35,unemployed,High Balance,16,3,18.75
+18-25,services,Low Balance,103,19,18.446601941747574
+26-35,management,Medium Balance,996,179,17.9718875502008
+56-65,housemaid,Medium Balance,67,12,17.91044776119403
+26-35,unemployed,Low Balance,248,43,17.338709677419356
+26-35,student,Negative Balance,35,6,17.142857142857142
+36-45,unemployed,Medium Balance,126,21,16.666666666666664
+26-35,entrepreneur,Very High Balance,6,1,16.666666666666664
+46-55,housemaid,Very High Balance,6,1,16.666666666666664
+18-25,blue-collar,Low Balance,146,24,16.43835616438356
+46-55,management,Medium Balance,581,94,16.179001721170398
+26-35,technician,Medium Balance,710,114,16.056338028169016
+56-65,self-employed,Medium Balance,25,4,16.0
+56-65,entrepreneur,Medium Balance,38,6,15.789473684210526
+36-45,management,Medium Balance,837,132,15.770609318996415
+46-55,unemployed,Medium Balance,90,14,15.555555555555555
+56-65,retired,Low Balance,521,81,15.547024952015356
+36-45,services,Very High Balance,13,2,15.384615384615385
+18-25,admin.,Low Balance,111,17,15.315315315315313
+56-65,technician,Low Balance,204,31,15.196078431372548
+36-45,technician,Medium Balance,623,94,15.08828250401284
+26-35,management,Low Balance,1821,274,15.046677649643053
+56-65,management,Low Balance,302,45,14.90066225165563
+46-55,admin.,Medium Balance,309,46,14.886731391585762
+26-35,self-employed,Low Balance,320,46,14.374999999999998
+36-45,unemployed,Negative Balance,70,10,14.285714285714285
+46-55,admin.,High Balance,42,6,14.285714285714285
+46-55,unknown,Medium Balance,35,5,14.285714285714285
+36-45,unknown,Low Balance,28,4,14.285714285714285
+26-35,unknown,Medium Balance,14,2,14.285714285714285
+36-45,housemaid,High Balance,14,2,14.285714285714285
+65+,housemaid,Low Balance,7,1,14.285714285714285
+36-45,management,High Balance,190,27,14.210526315789473
+46-55,management,High Balance,141,20,14.184397163120568
+36-45,self-employed,Medium Balance,156,22,14.102564102564102
+26-35,admin.,High Balance,50,7,14.000000000000002
+26-35,housemaid,Medium Balance,43,6,13.953488372093023
+56-65,technician,Medium Balance,108,15,13.88888888888889
+56-65,admin.,Low Balance,130,18,13.846153846153847
+36-45,services,Medium Balance,304,42,13.815789473684212
+46-55,technician,Very High Balance,22,3,13.636363636363635
+46-55,technician,Medium Balance,391,53,13.554987212276215
+46-55,entrepreneur,Negative Balance,68,9,13.23529411764706
+46-55,retired,Medium Balance,114,15,13.157894736842104
+56-65,unemployed,Low Balance,61,8,13.114754098360656
+36-45,admin.,Medium Balance,406,53,13.054187192118228
+26-35,admin.,Low Balance,1219,159,13.043478260869565
+36-45,entrepreneur,High Balance,23,3,13.043478260869565
+56-65,services,Negative Balance,23,3,13.043478260869565
+46-55,technician,High Balance,70,9,12.857142857142856
+26-35,admin.,Medium Balance,383,49,12.793733681462141
+46-55,unknown,Low Balance,47,6,12.76595744680851
+26-35,technician,High Balance,111,14,12.612612612612612
+26-35,services,Medium Balance,311,39,12.540192926045016
+46-55,entrepreneur,High Balance,24,3,12.5
+56-65,admin.,High Balance,16,2,12.5
+56-65,unemployed,Negative Balance,16,2,12.5
+18-25,blue-collar,High Balance,8,1,12.5
+26-35,housemaid,Very High Balance,8,1,12.5
+46-55,self-employed,Very High Balance,8,1,12.5
+56-65,unemployed,High Balance,8,1,12.5
+46-55,retired,Negative Balance,57,7,12.280701754385964
+36-45,management,Very High Balance,90,11,12.222222222222221
+36-45,admin.,High Balance,41,5,12.195121951219512
+46-55,admin.,Low Balance,507,59,11.637080867850099
+56-65,self-employed,Low Balance,52,6,11.538461538461538
+46-55,housemaid,Medium Balance,123,14,11.38211382113821
+36-45,unemployed,Low Balance,195,22,11.282051282051283
+18-25,blue-collar,Negative Balance,71,8,11.267605633802818
+36-45,management,Low Balance,1385,155,11.191335740072201
+36-45,technician,High Balance,108,12,11.11111111111111
+46-55,services,High Balance,27,3,11.11111111111111
+46-55,management,Very High Balance,75,8,10.666666666666668
+26-35,admin.,Negative Balance,323,34,10.526315789473683
+18-25,admin.,Negative Balance,19,2,10.526315789473683
+46-55,blue-collar,Very High Balance,19,2,10.526315789473683
+46-55,self-employed,High Balance,19,2,10.526315789473683
+56-65,self-employed,Negative Balance,19,2,10.526315789473683
+36-45,admin.,Low Balance,864,90,10.416666666666668
+26-35,services,High Balance,39,4,10.256410256410255
+36-45,blue-collar,Very High Balance,39,4,10.256410256410255
+46-55,blue-collar,High Balance,108,11,10.185185185185185
+46-55,technician,Negative Balance,287,29,10.104529616724738
+26-35,technician,Low Balance,1705,172,10.087976539589443
+36-45,entrepreneur,Medium Balance,140,14,10.0
+26-35,entrepreneur,Negative Balance,70,7,10.0
+26-35,self-employed,Very High Balance,10,1,10.0
+46-55,management,Low Balance,873,86,9.851088201603666
+46-55,services,Negative Balance,133,13,9.774436090225564
+56-65,services,Medium Balance,62,6,9.67741935483871
+36-45,self-employed,Negative Balance,73,7,9.58904109589041
+56-65,blue-collar,Medium Balance,162,15,9.25925925925926
+56-65,management,Negative Balance,119,11,9.243697478991598
+36-45,blue-collar,High Balance,98,9,9.183673469387756
+26-35,blue-collar,Low Balance,1888,173,9.163135593220339
+36-45,blue-collar,Medium Balance,831,76,9.14560770156438
+56-65,entrepreneur,Low Balance,55,5,9.090909090909092
+56-65,unknown,Medium Balance,22,2,9.090909090909092
+26-35,entrepreneur,High Balance,11,1,9.090909090909092
+26-35,services,Low Balance,928,83,8.943965517241379
+36-45,technician,Low Balance,1257,112,8.910103420843278
+26-35,self-employed,Negative Balance,68,6,8.823529411764707
+26-35,blue-collar,High Balance,91,8,8.791208791208792
+36-45,self-employed,Very High Balance,23,2,8.695652173913043
+46-55,housemaid,Low Balance,198,17,8.585858585858585
+46-55,entrepreneur,Medium Balance,95,8,8.421052631578947
+46-55,technician,Low Balance,752,63,8.377659574468085
+56-65,services,Low Balance,96,8,8.333333333333332
+36-45,retired,Negative Balance,12,1,8.333333333333332
+46-55,blue-collar,Medium Balance,643,52,8.087091757387247
+26-35,blue-collar,Medium Balance,650,52,8.0
+36-45,entrepreneur,Negative Balance,101,8,7.920792079207921
+36-45,entrepreneur,Low Balance,278,22,7.913669064748201
+56-65,housemaid,Negative Balance,38,3,7.894736842105263
+46-55,services,Medium Balance,221,17,7.6923076923076925
+56-65,admin.,Negative Balance,39,3,7.6923076923076925
+26-35,admin.,Very High Balance,13,1,7.6923076923076925
+36-45,services,Low Balance,676,51,7.544378698224852
+56-65,blue-collar,Low Balance,282,21,7.446808510638298
+46-55,entrepreneur,Very High Balance,14,1,7.142857142857142
+26-35,entrepreneur,Medium Balance,85,6,7.0588235294117645
+56-65,blue-collar,High Balance,43,3,6.976744186046512
+26-35,housemaid,Low Balance,115,8,6.956521739130435
+26-35,services,Negative Balance,331,23,6.948640483383686
+46-55,retired,High Balance,15,1,6.666666666666667
+46-55,services,Low Balance,454,30,6.607929515418502
+36-45,services,High Balance,62,4,6.451612903225806
+26-35,blue-collar,Very High Balance,31,2,6.451612903225806
+36-45,management,Negative Balance,519,33,6.358381502890173
+18-25,services,Negative Balance,32,2,6.25
+46-55,management,Negative Balance,324,20,6.172839506172839
+26-35,blue-collar,Negative Balance,617,38,6.158833063209076
+36-45,admin.,Negative Balance,295,18,6.101694915254238
+46-55,blue-collar,Low Balance,1104,66,5.978260869565218
+26-35,management,Negative Balance,438,26,5.93607305936073
+56-65,retired,Negative Balance,169,10,5.9171597633136095
+36-45,housemaid,Low Balance,187,11,5.88235294117647
+56-65,housemaid,Low Balance,124,7,5.64516129032258
+26-35,entrepreneur,Low Balance,213,12,5.633802816901409
+26-35,technician,Negative Balance,483,27,5.590062111801243
+46-55,self-employed,Low Balance,161,9,5.590062111801243
+46-55,entrepreneur,Low Balance,201,11,5.472636815920398
+36-45,technician,Negative Balance,408,22,5.392156862745098
+36-45,services,Negative Balance,280,15,5.357142857142857
+56-65,blue-collar,Negative Balance,75,4,5.333333333333334
+36-45,self-employed,Low Balance,250,13,5.2
+36-45,blue-collar,Low Balance,1805,91,5.041551246537397
+18-25,technician,Negative Balance,20,1,5.0
+46-55,admin.,Negative Balance,183,9,4.918032786885246
+56-65,technician,Negative Balance,63,3,4.761904761904762
+36-45,blue-collar,Negative Balance,614,28,4.5602605863192185
+26-35,housemaid,Negative Balance,44,2,4.545454545454546
+36-45,self-employed,High Balance,22,1,4.545454545454546
+46-55,self-employed,Medium Balance,111,5,4.504504504504505
+36-45,housemaid,Medium Balance,89,4,4.49438202247191
+46-55,retired,Low Balance,173,7,4.046242774566474
+46-55,self-employed,Negative Balance,50,2,4.0
+46-55,housemaid,Negative Balance,51,2,3.9215686274509802
+26-35,unemployed,Negative Balance,53,2,3.7735849056603774
+36-45,housemaid,Negative Balance,56,2,3.571428571428571
+46-55,blue-collar,Negative Balance,349,12,3.4383954154727796
+56-65,unknown,Low Balance,30,1,3.3333333333333335
+46-55,unemployed,Negative Balance,39,1,2.564102564102564
+36-45,retired,Low Balance,41,1,2.4390243902439024
+36-45,unknown,Medium Balance,27,0,0.0
+56-65,entrepreneur,Negative Balance,24,0,0.0
+46-55,unemployed,High Balance,14,0,0.0
+46-55,unknown,Negative Balance,14,0,0.0
+56-65,services,High Balance,13,0,0.0
+56-65,blue-collar,Very High Balance,12,0,0.0
+36-45,retired,Medium Balance,11,0,0.0
+46-55,unemployed,Very High Balance,10,0,0.0
+26-35,retired,Low Balance,9,0,0.0
+46-55,services,Very High Balance,9,0,0.0
+56-65,housemaid,High Balance,9,0,0.0
+26-35,services,Very High Balance,8,0,0.0
+56-65,entrepreneur,High Balance,8,0,0.0
+36-45,housemaid,Very High Balance,7,0,0.0
+56-65,housemaid,Very High Balance,7,0,0.0
+65+,management,High Balance,7,0,0.0
+56-65,entrepreneur,Very High Balance,6,0,0.0
+26-35,unknown,High Balance,5,0,0.0
+26-35,unknown,Negative Balance,5,0,0.0
+36-45,unemployed,Very High Balance,5,0,0.0
+26-35,unemployed,Very High Balance,4,0,0.0
+46-55,retired,Very High Balance,4,0,0.0
+18-25,services,High Balance,3,0,0.0
+18-25,unemployed,Negative Balance,3,0,0.0
+36-45,retired,High Balance,3,0,0.0
+36-45,student,High Balance,3,0,0.0
+36-45,unknown,High Balance,3,0,0.0
+36-45,unknown,Very High Balance,3,0,0.0
+56-65,unemployed,Very High Balance,3,0,0.0
+56-65,unknown,High Balance,3,0,0.0
+65+,blue-collar,Medium Balance,3,0,0.0
+65+,management,Very High Balance,3,0,0.0
+18-25,entrepreneur,Negative Balance,2,0,0.0
+18-25,retired,Low Balance,2,0,0.0
+18-25,self-employed,Negative Balance,2,0,0.0
+18-25,unknown,Low Balance,2,0,0.0
+26-35,housemaid,High Balance,2,0,0.0
+56-65,services,Very High Balance,2,0,0.0
+56-65,unknown,Negative Balance,2,0,0.0
+65+,admin.,Low Balance,2,0,0.0
+65+,blue-collar,High Balance,2,0,0.0
+65+,entrepreneur,Very High Balance,2,0,0.0
+18-25,entrepreneur,Very High Balance,1,0,0.0
+18-25,management,High Balance,1,0,0.0
+18-25,unemployed,Very High Balance,1,0,0.0
+26-35,unknown,Very High Balance,1,0,0.0
+46-55,student,Low Balance,1,0,0.0
+65+,admin.,High Balance,1,0,0.0
+65+,admin.,Very High Balance,1,0,0.0
+65+,blue-collar,Very High Balance,1,0,0.0
+65+,management,Negative Balance,1,0,0.0
+65+,self-employed,High Balance,1,0,0.0
+65+,services,Very High Balance,1,0,0.0
+65+,unemployed,Medium Balance,1,0,0.0
+65+,unknown,High Balance,1,0,0.0
+65+,unknown,Negative Balance,1,0,0.0
