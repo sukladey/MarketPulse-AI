@@ -81,7 +81,7 @@ MarketPulseAI/
 ├── models/
 ├── requirements.txt
 └── README.md
-
+```
 
 ## Business Insights
 
